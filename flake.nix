@@ -18,7 +18,7 @@
           src = self;
 
           # Run `nix build` once, then replace with the hash from the error.
-          vendorHash = "sha256-o4CShxZ8HUL2zcIEcdhr7xTjuVUIPj86zyRTYgsC6dc=";
+          vendorHash = "sha256-mDozXTIhD/ds7nArdzCb8yLubYYm5eb7Oa+HzDuuMFA=";
 
           subPackages = [ "cmd/sni" ];
 
